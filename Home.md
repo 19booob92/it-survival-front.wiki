@@ -17,3 +17,5 @@
 
 // Nie używać {{}} do wczytywania danych w stronach startowych tam lepiej ng-bind
 
+W oknach używać .resolve - czeka na asynchroniczne pobierania
+
